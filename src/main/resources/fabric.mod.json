@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "targethud",
+  "version": "${version}",
+  "name": "Target HUD",
+  "description": "Shows nick, HP, items and armor durability of the player you look at",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.targethud.TargetHudClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
